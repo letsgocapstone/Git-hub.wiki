@@ -89,7 +89,98 @@ git remote add origin https://github.com/letsgocapstone/backend.git
 
 
 
+
+### 3. `git branch'의 개념및 활용 (매우중요 !!!)
+
 ![image](https://github.com/user-attachments/assets/b1b924ef-3212-4ffd-963d-dce80fda923d)
+
+* 위는 실무에서 매우 자주 사용되는 사진으로 이해해두시면 매우 편합니다.
+
+## Git 명령어 Wiki: `git branch` (브랜치)
+
+### 3. `git branch`: 브랜치 개념 및 활용 (매우 중요!!!)
+
+Git 브랜치는 독립적인 작업 공간을 제공하여 여러 개발자가 동시에 다양한 기능을 개발하거나 버그를 수정할 수 있도록 도와주는 핵심 기능입니다. 마치 나뭇가지가 여러 갈래로 뻗어나가는 것처럼, 브랜치를 통해 프로젝트의 여러 버전을 동시에 관리할 수 있습니다.
+
+### 3.1. 브랜치를 왜 써야 할까요?
+
+* **동시 작업**: 여러 개발자가 동시에 독립적인 작업을 진행할 수 있습니다.
+* **기능 개발**: 새로운 기능을 개발할 때 메인 브랜치에 영향을 주지 않고 독립적인 브랜치에서 개발할 수 있습니다.
+>등등 다양한 이유가 존재 하지만 가장 큰 이유는 동시 개발 가능입니다 . 게임을 생각하시면 편합니다 . 예를 들어 저희는 롤을 항상 플레이 하고 있지만 실제 개발팀에선 버그 이슈 관련 , 개선사항 관련 개발을 꾸준히 진행하고 있습니다. 코드 변경 진행중인데 저희는 게임을 어떻게 끊기지 않고 할 수 있을까요? 그 이유가 브랜치입니다.
+
+
+
+* **로컬 브랜치**: 로컬 컴퓨터에 저장된 브랜치입니다. 로컬에서 작업을 수행하고 커밋을 기록합니다.
+* **원격 브랜치**: 원격 저장소(GitHub, GitLab 등)에 저장된 브랜치입니다. 다른 개발자와 협업하거나 백업 목적으로 사용됩니다.
+* 로컬 브랜치는 `git push` 명령어를 통해 원격 브랜치로 업로드되고, `git pull` 명령어를 통해 원격 브랜치의 변경 사항을 로컬 브랜치로 가져올 수 있습니다.
+
+### 3.3. 관련 명령어
+
+* **`git branch`**: 로컬 브랜치 목록을 표시합니다. 현재 활성화된 브랜치는 `*` 표시로 나타납니다.
+    
+    ```bash
+    git branch 
+    ```
+    
+* **`git branch <브랜치_이름>`**: 새로운 로컬 브랜치를 생성합니다.
+    
+    ```bash
+    git branch feature/new-feature
+    ```
+    
+* **`git checkout <브랜치_이름>`**: 지정된 브랜치로 전환합니다.
+    
+    ```bash
+    git checkout feature/new-feature
+    ```
+    
+* **`git checkout -b <브랜치_이름>`**: 새로운 브랜치를 생성하고 바로 전환합니다.
+    
+    ```bash
+    git checkout -b feature/new-feature
+    ```
+    
+* **`git branch -d <브랜치_이름>`**: 로컬 브랜치를 삭제합니다. (병합된 브랜치만 삭제 가능)
+    
+    ```bash
+    git branch -d feature/new-feature
+    ```
+    
+* ** 'git checkout -b <로컬_브랜치_이름> origin/<원격_브랜치_이름>'**: 원격에 생성되어 있는 원격 브랜치중 하나를 연결하며 로컬브랜치 생성 (제일 많이 사용됨).
+    
+    ```bash
+    git checkout -b <로컬_브랜치_이름> origin/<원격_브랜치_이름>
+    ```
+    
+* **`git push origin <브랜치_이름>`**: 로컬 브랜치를 원격 저장소에 업로드합니다.(원격 브랜치가 없을때 푸시하면서 원격 브랜치를 생성하는것입니다.)
+    
+    ```bash
+    git push origin feature/new-feature
+    ```
+    
+* **`git pull origin <브랜치_이름>`**: 원격 브랜치의 변경 사항을 로컬 브랜치로 가져옵니다.
+    
+    ```bash
+    git pull origin feature/new-feature
+    ```
+    
+* **`git merge <브랜치_이름>`**: 현재 브랜치에 지정된 브랜치의 변경 사항을 병합합니다.
+    
+    ```bash
+    git merge feature/new-feature
+    ```
+    
+* **`git branch -r`**: 원격 브랜치 목록을 표시합니다.
+    
+    ```bash
+    git branch -r
+    ```
+    
+* **`git branch -a`**: 로컬 및 원격 브랜치 목록을 모두 표시합니다.
+    
+    ```bash
+    git branch -a
+    ```
 
 
 
