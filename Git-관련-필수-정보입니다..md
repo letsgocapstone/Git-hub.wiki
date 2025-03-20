@@ -2,7 +2,7 @@
 
 ---
 
-# ## 🚀 1. `git clone`: 원격 저장소 복제  
+#  🚀 1. `git clone`: 원격 저장소 복제  
 
 ---
 > git clone 명령어는 원격 Git 저장소의 모든 내용(파일, 커밋 기록, 브랜치 등)을 로컬 컴퓨터의 새 디렉토리에 복사하는 데 사용됩니다. 즉 원격 저장소의 폴더를 로컬에 그대로 구축하는 것을 의미합니다. 
@@ -42,7 +42,7 @@ git clone -b <원격 브랜치 이름> <원격_저장소_URL>
 
 ---
 
-## 🏗️ 2. `git init`: 로컬 저장소 초기화 및 원격 저장소 연결
+# 🏗️ 2. `git init`: 로컬 저장소 초기화 및 원격 저장소 연결
 
 ---
 
@@ -98,7 +98,7 @@ git remote add origin https://github.com/letsgocapstone/backend.git
 
 ---
 
-## 🏗️ 3. `git branch'의 개념및 활용 (매우중요 !!!)
+# 🏗️ 3. `git branch'의 개념및 활용 (매우중요 !!!)
 
 ---
 ![image](https://github.com/user-attachments/assets/b1b924ef-3212-4ffd-963d-dce80fda923d)
