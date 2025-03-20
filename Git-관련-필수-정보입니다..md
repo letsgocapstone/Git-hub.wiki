@@ -96,10 +96,11 @@ git remote add origin https://github.com/letsgocapstone/backend.git
 
 
 
-
+---
 
 ## 🏗️ 3. `git branch'의 개념및 활용 (매우중요 !!!)
 
+---
 ![image](https://github.com/user-attachments/assets/b1b924ef-3212-4ffd-963d-dce80fda923d)
 
 * 위는 실무에서 매우 자주 사용되는 사진으로 이해해두시면 매우 편합니다.
